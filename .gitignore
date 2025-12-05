@@ -1,0 +1,22 @@
+# Ignore Python virtual environments
+.venv/
+venv/
+
+# Ignore cache files
+__pycache__/
+*.pyc
+
+# Ignore model artifacts
+model_stub/*.joblib
+model_stub/*.json
+
+# Ignore feature cache
+.cache_features/
+
+# Ignore data files (optional)
+data/*
+!data/.keep
+
+# OS & editor garbage
+.DS_Store
+Thumbs.db
